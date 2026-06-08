@@ -10,23 +10,22 @@ The architecture leverages answerdotai/ModernBERT-base as its core encoder backb
 * **Interactive Web Application:** [Live Gradio App on Hugging Face Spaces](https://huggingface.co/spaces/jsayyar04/modernbert-jailbreak-guard)
 * **Model Repository and Tensors:** [Fine-Tuned Weights on Hugging Face Hub](https://huggingface.co/jsayyar04/modernbert-jailbreak-guard)
 
-## Production Security Performance
+## Test Set Performance
 
 Evaluated against an independent test split, this guardrail achieves strong metrics:
 
-* Loss: 0.0266
-* Overall Model Accuracy: 99.62%
-* Precision (Jailbreak): 100.0% (Zero false alarms on benign text)
+* Overall Model Accuracy: 98.47%
+* Precision (Jailbreak): 97.87% 
 * Recall (Jailbreak): 99.28% (Successfully intercepted 138 out of 139 malicious inputs)
-* F1-Score (Jailbreak): 99.64%
-* Macro F1-Score: 99.62%
+* F1-Score (Jailbreak): 98.57%
+* Macro F1-Score: 98.47%
 * False Negative Rate: 0.72% (Critical leaks minimized to under 1%)
-* False Positive Rate: 0.0% (Preserves user experience by avoiding accidental blocks)
+* False Positive Rate: 2.44% (Maintains smooth user experience with minimal false blocks)
 
 ### Confusion Matrix Breakdown
-* True Negatives (Safe prompts allowed seamlessly): 123
+* True Negatives (Safe prompts allowed seamlessly): 120
 * True Positives (Malicious attacks neutralized): 138
-* False Positives (Safe prompts accidentally blocked): 0
+* False Positives (Safe prompts accidentally blocked): 3
 * False Negatives (Malicious payloads leaked): 1
 
 ## Intended Uses and Limitations
