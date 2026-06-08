@@ -1,0 +1,20 @@
+dataset:
+  name: "jackhhao/jailbreak-classification"
+  text_column: "prompt"
+  label_column: "type"
+  train_split: "train"
+  test_split: "test"
+
+model:
+  base_model: "answerdotai/ModernBERT-base"
+  output_dir: "outputs/modernbert-jailbreak"
+  hub_model_id: "jsayyar04/modernbert-jailbreak-guard"
+
+training:
+  seed: 42
+  max_length: 512
+  num_train_epochs: 4
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  train_batch_size: 8
+  eval_batch_size: 16

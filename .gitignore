@@ -1,0 +1,15 @@
+# Ignore training outputs and local weights
+outputs/
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# Python environment and cache artifacts
+__pycache__/
+*.pyc
+.env
+
+# Jupyter and OS system garbage
+.ipynb_checkpoints/
+.DS_Store
